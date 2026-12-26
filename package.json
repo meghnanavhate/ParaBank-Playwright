@@ -1,0 +1,23 @@
+{
+  "name": "parabank-playwright",
+  "version": "1.0.0",
+  "description": "ParaBank Automation Testing using Playwright and Cucumber",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js \"tests/features/*.feature\" --require \"tests/step-definitions/*.js\"",
+    "test:report": "cucumber-js \"tests/features/*.feature\" --require \"tests/step-definitions/*.js\" --format progress --format json:reports/cucumber-report.json --format html:reports/cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@cucumber/html-formatter": "^25.0.1",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
