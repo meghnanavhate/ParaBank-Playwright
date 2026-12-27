@@ -1,4 +1,3 @@
-
 require('dotenv').config();
 
 const { test, expect } = require('@playwright/test');
@@ -18,4 +17,5 @@ test('ParaBank login test', async ({ page }) => {
   await expect(
     page.getByRole('heading', { name: 'Accounts Overview' })
   ).toBeVisible();
+
 });
